@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Management Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>Student Management Dashboard</h1>
+
+  <div class="form">
+    <input id="name" placeholder="Student Name">
+    <input id="regno" placeholder="Register Number">
+    <input id="dept" placeholder="Department">
+    <input id="year" placeholder="Year">
+    <input id="marks" placeholder="Marks">
+    <button onclick="addStudent()">Add / Update Student</button>
+  </div>
+
+  <input id="search" placeholder="Search by Name or Reg No">
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Reg No</th>
+        <th>Department</th>
+        <th>Year</th>
+        <th>Marks</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
